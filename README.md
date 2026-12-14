@@ -9,8 +9,8 @@ VETROMIR. It does not contain the game source code, installers or release files.
 - Languages: English and Serbian
 - Price: $1 on itch.io
 
-The itch.io page has the bilingual Mac game as DMG and ZIP, plus the
-Digital Companion. The GitHub release keeps the same installers and their
-SHA-256 checksums for verification. This update does not publish a new mobile build.
+The game is sold only on itch.io, as a bilingual Mac DMG and ZIP together
+with the Digital Companion. GitHub releases keep the release notes and SHA-256
+checksums, not the installers. This update does not publish a new mobile build.
 
 Copyright (c) 2026 Srdjan Kotarlic. All rights reserved.
